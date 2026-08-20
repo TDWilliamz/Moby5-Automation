@@ -1,0 +1,14 @@
+node_modules/
+allure-results/
+allure-report/
+appium-logs/
+*.log
+
+# ad-hoc debug artifacts from manual Appium exploration (session.json, click.json, etc.)
+session.json
+click.json
+el.json
+action.json
+source_raw.json
+shot_raw.json
+.session_id
